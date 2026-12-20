@@ -4,10 +4,11 @@ import { projectsList } from "../data/projects";
 
 const AllProjects = () => {
   return (
-    <section id="projects" className="mt-4 sm:mt-8">
-      <p className="text-xs font-bold text-neutral-900 dark:text-neutral-100 uppercase tracking-widest mb-6">
-        All Projects
-      </p>
+    <main id="main-content" tabIndex={-1}>
+      <section id="projects" className="mt-4 sm:mt-8">
+        <h1 className="text-2xl sm:text-3xl font-bold text-neutral-900 dark:text-neutral-100 tracking-tight mb-6">
+          All Projects
+        </h1>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-10 sm:gap-12">
         {projectsList.map((project) => (
@@ -23,7 +24,8 @@ const AllProjects = () => {
           ← Back to Home
         </Link>
       </div>
-    </section>
+      </section>
+    </main>
   );
 };
 

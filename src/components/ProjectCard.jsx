@@ -11,7 +11,10 @@ const ProjectCard = ({ project }) => (
       <img
         src={project.image}
         alt={`${project.title} Preview`}
-        className="w-full block opacity-90 hover:opacity-100 transition-opacity rounded-sm"
+        width={1280}
+        height={720}
+        loading="lazy"
+        className="w-full aspect-video object-cover block opacity-90 hover:opacity-100 transition-opacity rounded-sm"
       />
     </div>
 
